@@ -8,5 +8,5 @@ dsfsdf
 dsffds
 dsfdsffsdsdsd
 ![Hello](http://bitsocialmedia.com/wp-content/uploads/2013/07/Internet-Troll.jpg)
-[[fdfdgfdg]]
+
 [Heyy](citm.upc.edu)
